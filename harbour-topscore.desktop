@@ -13,7 +13,7 @@ Name=TopScore
 
 [X-Sailjail]
 # Replace with your organization as a reverse domain name
-OrganizationName=org.myorg
+OrganizationName=nl.thijssjiht
 # ApplicationName does not have to be identical to Name
 ApplicationName=harbour-topscore
 # Add the required permissions here

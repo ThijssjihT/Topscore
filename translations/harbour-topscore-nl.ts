@@ -57,14 +57,29 @@
 <context>
     <name>Settings</name>
     <message>
-        <location filename="../qml/pages/Settings.qml" line="15"/>
-        <source>Nested Page</source>
-        <translation>Geneste pagina</translation>
+        <location filename="../qml/pages/Settings.qml" line="17"/>
+        <source>Settings</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/Settings.qml" line="22"/>
-        <source>Item</source>
-        <translation>Item</translation>
+        <location filename="../qml/pages/Settings.qml" line="27"/>
+        <source>Time to commit scores</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/Settings.qml" line="33"/>
+        <source>Info</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/Settings.qml" line="37"/>
+        <source>Written by Claude Opus 4.7</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/Settings.qml" line="42"/>
+        <source>Source code on github</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -191,6 +206,11 @@
         <location filename="../qml/pages/Topscore.qml" line="31"/>
         <source>Chance</source>
         <translation>Kans</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/Topscore.qml" line="61"/>
+        <source>Settings</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/pages/Topscore.qml" line="65"/>
