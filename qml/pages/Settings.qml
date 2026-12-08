@@ -13,8 +13,8 @@ Page {
             width: parent.width
             spacing: Theme.paddingMedium
 
-            SectionHeader {
-                text: qsTr("Settings")
+            PageHeader {
+                title: qsTr("Settings")
             }
 
             Slider {
@@ -27,6 +27,11 @@ Page {
                 label: qsTr("Time to commit scores")
                 valueText: (value / 1000).toFixed(1) + " s"
                 onReleased: remorseTimeConfig.value = value
+            }
+
+            TextSwitch {
+                text: qsTr("Enable starting a new game directly from the game's drop down menu.")
+                enabled: false
             }
 
             SectionHeader {
