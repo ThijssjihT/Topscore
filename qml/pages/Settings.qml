@@ -18,20 +18,24 @@ Page {
             }
 
             Slider {
-                id: remorsTime
-                width: parent.width
-                minimumValue: 0
-                maximumValue: 6000
-                value: 2500
-                stepSize: 100
-                label: qsTr("Time to commit scores")
-                valueText: (value / 1000).toFixed(1) + " s"
-                onReleased: remorseTimeConfig.value = value
+                id:             remorseTime
+                width:          parent.width
+                minimumValue:   0
+                maximumValue:   6000
+                value:          3000
+                stepSize:       100
+                label:          qsTr("Time to commit scores")
+                valueText:      (value / 1000).toFixed(1) + " s"
+                Component.onCompleted: value = remorseTime.value
+                onReleased:     remorseTime.value = value
             }
 
             TextSwitch {
-                text: qsTr("Enable starting a new game directly from the game's drop down menu.")
-                enabled: false
+                text:           qsTr("Enable restarting from menu.")
+                description:    qsTr("Enable starting a new game directly from the game's drop down menu. This does make it easier to abandon games.")
+                automaticCheck: false
+                checked:        allowNewGame.value
+                onClicked:      allowNewGame.value = !checked
             }
 
             SectionHeader {

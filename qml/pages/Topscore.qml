@@ -58,12 +58,17 @@ Page {
         // PullDownMenu and PushUpMenu must be declared in SilicaFlickable, SilicaListView or SilicaGridView
         PullDownMenu {
             MenuItem {
-                text: qsTr("Settings")
-                onClicked: pageStack.animatorPush(Qt.resolvedUrl("Settings.qml"))
+                text:       qsTr("Restart game")
+                enabled:    allowNewGame.value
+                onClicked:  pageStack.replaceAbove(null, Qt.resolvedUrl("Topscore.qml"))
             }
             MenuItem {
-                text: qsTr("Top scores")
-                onClicked: pageStack.animatorPush(Qt.resolvedUrl("Scores.qml"))
+                text:       qsTr("Settings")
+                onClicked:  pageStack.animatorPush(Qt.resolvedUrl("Settings.qml"))
+            }
+            MenuItem {
+                text:       qsTr("Top scores")
+                onClicked:  pageStack.animatorPush(Qt.resolvedUrl("Scores.qml"))
             }
         }
 
