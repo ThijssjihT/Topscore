@@ -40,6 +40,26 @@ Page {
             }
 
             SectionHeader {
+                text: qsTr("Rules")
+            }
+
+            TextSwitch {
+                text:           qsTr("Extra Top Score bonus")
+                description:    qsTr("Every extra Top Score earns 100 bonus points, if the first one was scored as 50.")
+                automaticCheck: false
+                checked:        extraBonus.value
+                onClicked:      extraBonus.value = !checked
+            }
+
+            TextSwitch {
+                text:           qsTr("Joker rules")
+                description:    qsTr("An extra Top Score must go in the matching upper box if it is open. Otherwise it counts as a valid Full House or Straight.")
+                automaticCheck: false
+                checked:        jokerRules.value
+                onClicked:      jokerRules.value = !checked
+            }
+
+            SectionHeader {
                 text: qsTr("Info")
             }
 

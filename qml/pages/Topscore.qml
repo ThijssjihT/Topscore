@@ -40,9 +40,12 @@ Page {
     readonly property int   part1Subtotal:      (scoreTick, sumSection(1))
     readonly property int   part1Bonus:         part1Subtotal >= 63 ? 35 : 0
     readonly property int   part1Total:         part1Subtotal + part1Bonus
-    readonly property int   part2Total:         (scoreTick, sumSection(2))
+    readonly property int   part2Total:         (scoreTick, sumSection(2)) + topScoreBonus
     readonly property int   grandTotalVal:      part1Total + part2Total
     readonly property bool  gameComplete:       (scoreTick, allScoresFilled())
+    property bool           bonusRule:          extraBonus.value    // locked at the first score of a game
+    property int            bonusCount:         0
+    readonly property int   topScoreBonus:      bonusCount * 100
 
     RemorsePopup {
         id:             commitRemorse
@@ -130,6 +133,12 @@ Page {
                     clickable:  true
                     onClicked:  commitScore(index)
                 }
+            }
+            ScoreRow {
+                visible:    bonusRule
+                labelText:  qsTr("Top Score bonus")
+                hintText:   bonusCount + " × 100"
+                scoreText:  topScoreBonus
             }
             ScoreRow {
                 labelText:  qsTr("Total part 2")
@@ -315,6 +324,22 @@ Page {
         return false
     }
 
+    function topScoreEntry() {
+        for (var i = 0; i < scoreModel.count; i++) {
+            var e = scoreModel.get(i)
+            if (e.key === "topscore") return e
+        }
+        return null
+    }
+
+    function isExtraTopScore(dice) {
+        return allSame(dice) && topScoreEntry().filled
+    }
+
+    function earnsBonus(dice) {
+        return bonusRule && isExtraTopScore(dice) && topScoreEntry().score === 50
+    }
+
     function scoreFor(key, dice) {
         switch (key) {
         case "ones":            return countFace(dice, 1) * 1
@@ -339,14 +364,24 @@ Page {
         var entry = scoreModel.get(index)
         if (entry.filled) return    // ← prevents overwriting
 
-        var s = scoreFor(entry.key, diceValues())
+        var dice = diceValues()
+        var s = scoreFor(entry.key, dice)
+        var bonus = earnsBonus(dice)
+        var msg   = bonus
+                  //: %1 = category name, %2 = points, %3 = bonus points
+                  ? qsTr("Scoring %1: %2 + %3 bonus").arg(entry.label).arg(s).arg(100)
+                  //: %1 = category name (e.g. "Fives"), %2 = points
+                  : qsTr("Scoring %1: %2").arg(entry.label).arg(s)
+
         pendingIndex = index
         commitRemorse.execute(
             //: %1 = category name (e.g. "Fives"), %2 = points
             qsTr("Scoring %1: %2").arg(entry.label).arg(s),
             function() {
+                if (scoreTick === 0) bonusRule = extraBonus.value
                 scoreModel.setProperty(index, "score",  s)
                 scoreModel.setProperty(index, "filled", true)
+                if (bonus) bonusCount++
                 scoreTick++
                 pendingIndex = -1
                 resetTurn()

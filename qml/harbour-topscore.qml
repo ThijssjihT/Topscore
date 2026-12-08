@@ -7,6 +7,8 @@ ApplicationWindow {
     property alias scoreStore:  theStore
     property alias remorseTime: remorseTimeValue
     property alias allowNewGame:allowNewGameValue
+    property alias extraBonus:  extraBonusValue
+    property alias jokerRules:  jokerRulesValue
 
     ScoreStore { id: theStore }
 
@@ -18,6 +20,16 @@ ApplicationWindow {
     ConfigurationValue {
         id:             allowNewGameValue
         key:            "/apps/harbour-topscore/allowNewGame"
+        defaultValue:   false
+    }
+    ConfigurationValue {
+        id:             extraBonusValue
+        key:            "/apps/harbour-topscore/extraBonus"
+        defaultValue:   false
+    }
+    ConfigurationValue {
+        id:             jokerRulesValue
+        key:            "/apps/harbour-topscore/jokerRules"
         defaultValue:   false
     }
 
