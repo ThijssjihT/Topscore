@@ -12,6 +12,8 @@ Page {
 
     Component.onCompleted:  topList = scoreStore.topScores(10)
 
+    RemorsePopup { id: newGameRemorse }
+
     SilicaListView {
         anchors.fill:   parent
         model:          topList
@@ -19,8 +21,15 @@ Page {
         PullDownMenu {
             MenuItem {
                 text:       qsTr("New game")
-                onClicked:  pageStack.animatorReplace(
-                                Qt.resolvedUrl("Topscore.qml"))
+                onClicked: {
+                    var start = function() {
+                        pageStack.replaceAbove(null, Qt.resolvedUrl("Topscore.qml"))
+                    }
+                    if (justFinishedScore < 0 && scoreStore.currentTotal > 0)
+                        newGameRemorse.execute(qsTr("Restarting"), start, remorseTime.value)
+                    else
+                        start()
+                }
             }
         }
 
