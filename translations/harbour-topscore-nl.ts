@@ -36,7 +36,7 @@
     <message>
         <location filename="../qml/pages/Scores.qml" line="29"/>
         <source>Restarting</source>
-        <translation type="unfinished"></translation>
+        <translation>Herstarten</translation>
     </message>
     <message>
         <location filename="../qml/pages/Scores.qml" line="40"/>
@@ -64,37 +64,37 @@
     <message>
         <location filename="../qml/pages/Settings.qml" line="17"/>
         <source>Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Instellingen</translation>
     </message>
     <message>
         <location filename="../qml/pages/Settings.qml" line="27"/>
         <source>Time to commit scores</source>
-        <translation type="unfinished"></translation>
+        <translation>Tijd tot opslaan scores</translation>
     </message>
     <message>
         <location filename="../qml/pages/Settings.qml" line="34"/>
         <source>Enable restarting from menu.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sta herstarten vanuit menu toe.</translation>
     </message>
     <message>
         <location filename="../qml/pages/Settings.qml" line="35"/>
         <source>Enable starting a new game directly from the game&apos;s drop down menu. This does make it easier to abandon games.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sta het starten van een nieuw spel direct vanuit het dropdownmenu in het spelscherm. Dit maakt het makkelijker een bestaand spel te verlaten.</translation>
     </message>
     <message>
         <location filename="../qml/pages/Settings.qml" line="42"/>
         <source>Info</source>
-        <translation type="unfinished"></translation>
+        <translation>Info</translation>
     </message>
     <message>
         <location filename="../qml/pages/Settings.qml" line="46"/>
         <source>Written by Claude Opus 4.7</source>
-        <translation type="unfinished"></translation>
+        <translation>Geschreven door Caude Opus 4.7</translation>
     </message>
     <message>
         <location filename="../qml/pages/Settings.qml" line="51"/>
         <source>Source code on github</source>
-        <translation type="unfinished"></translation>
+        <translation>Broncode op GitHub</translation>
     </message>
 </context>
 <context>
@@ -225,17 +225,17 @@
     <message>
         <location filename="../qml/pages/Topscore.qml" line="61"/>
         <source>Restart game</source>
-        <translation type="unfinished"></translation>
+        <translation>Spel herstarten</translation>
     </message>
     <message>
         <location filename="../qml/pages/Topscore.qml" line="64"/>
         <source>Restarting</source>
-        <translation type="unfinished"></translation>
+        <translation>Herstarten</translation>
     </message>
     <message>
         <location filename="../qml/pages/Topscore.qml" line="69"/>
         <source>Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Instellingen</translation>
     </message>
     <message>
         <location filename="../qml/pages/Topscore.qml" line="73"/>
