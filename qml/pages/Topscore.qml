@@ -49,6 +49,8 @@ Page {
         onCanceled:     pendingIndex = -1
     }
 
+    RemorsePopup { id: restartRemorse }
+
     // To enable PullDownMenu, place our content in a SilicaFlickable
     SilicaFlickable {
         anchors.fill:           parent
@@ -60,7 +62,7 @@ Page {
             MenuItem {
                 text:       qsTr("Restart game")
                 enabled:    allowNewGame.value
-                onClicked:  commitRemorse.execute(
+                onClicked:  restartRemorse.execute(
                                 qsTr("Restarting"),
                                 function() { pageStack.replaceAbove(null, Qt.resolvedUrl("Topscore.qml")) },
                                 remorseTime.value )

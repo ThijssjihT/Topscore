@@ -36,7 +36,7 @@
     <message>
         <location filename="../qml/pages/Scores.qml" line="29"/>
         <source>Restarting</source>
-        <translation>Nuestarten</translation>
+        <translation>Neustarten</translation>
     </message>
     <message>
         <location filename="../qml/pages/Scores.qml" line="40"/>
@@ -62,37 +62,37 @@
 <context>
     <name>Settings</name>
     <message>
-        <location filename="../qml/pages/Settings.qml" line="17"/>
+        <location filename="../qml/pages/Settings.qml" line="18"/>
         <source>Settings</source>
         <translation>Einstellungen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Settings.qml" line="27"/>
+        <location filename="../qml/pages/Settings.qml" line="28"/>
         <source>Time to commit scores</source>
-        <translation>Zeit zum Eintragen der Ergebnisse</translation>
-    </message>
-    <message>
-        <location filename="../qml/pages/Settings.qml" line="34"/>
-        <source>Enable restarting from menu.</source>
-        <translation>Neustart über Menü erlauben.</translation>
+        <translation>Bedenkzeit</translation>
     </message>
     <message>
         <location filename="../qml/pages/Settings.qml" line="35"/>
+        <source>Enable restarting from menu</source>
+        <translation>Neustart über Menü erlauben</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/Settings.qml" line="36"/>
         <source>Enable starting a new game directly from the game&apos;s drop down menu. This does make it easier to abandon games.</source>
         <translation>Erlaube es, direkt über das Ausklappmenü im Spielbildschirm ein neues Spiel zu starten. Dadurch lässt sich ein laufendes Spiel leichter abbrechen.</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Settings.qml" line="42"/>
+        <location filename="../qml/pages/Settings.qml" line="43"/>
         <source>Info</source>
         <translation>Info</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Settings.qml" line="46"/>
+        <location filename="../qml/pages/Settings.qml" line="47"/>
         <source>Written by Claude Opus 4.7</source>
         <translation>Geschrieben von Claude Opus 4.7</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Settings.qml" line="51"/>
+        <location filename="../qml/pages/Settings.qml" line="52"/>
         <source>Source code on github</source>
         <translation>Quellcode auf GitHub</translation>
     </message>
@@ -208,7 +208,7 @@
     </message>
     <message>
         <location filename="../qml/pages/Topscore.qml" line="30"/>
-        <location filename="../qml/pages/Topscore.qml" line="89"/>
+        <location filename="../qml/pages/Topscore.qml" line="91"/>
         <source>Top Score</source>
         <translation>Top Score</translation>
     </message>
@@ -223,91 +223,91 @@
         <translation>Chance</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="61"/>
+        <location filename="../qml/pages/Topscore.qml" line="63"/>
         <source>Restart game</source>
         <translation>Spiel neustarten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="64"/>
+        <location filename="../qml/pages/Topscore.qml" line="66"/>
         <source>Restarting</source>
         <translation>Neustarten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="69"/>
+        <location filename="../qml/pages/Topscore.qml" line="71"/>
         <source>Settings</source>
         <translation>Einstellungen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="73"/>
+        <location filename="../qml/pages/Topscore.qml" line="75"/>
         <source>Top scores</source>
         <translation>Top Scores</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="90"/>
+        <location filename="../qml/pages/Topscore.qml" line="92"/>
         <source>Part 1</source>
         <translation>Teil 1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="104"/>
+        <location filename="../qml/pages/Topscore.qml" line="106"/>
         <source>Total points</source>
         <translation>Gesamtpunkte</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="109"/>
+        <location filename="../qml/pages/Topscore.qml" line="111"/>
         <source>Bonus on 63 or more</source>
         <translation>Bonus bei 63 oder mehr</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="110"/>
+        <location filename="../qml/pages/Topscore.qml" line="112"/>
         <source>35 points</source>
         <translation>35 Punkte</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="114"/>
-        <location filename="../qml/pages/Topscore.qml" line="140"/>
+        <location filename="../qml/pages/Topscore.qml" line="116"/>
+        <location filename="../qml/pages/Topscore.qml" line="142"/>
         <source>Total part 1</source>
         <translation>Gesamtsumme Teil 1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="119"/>
+        <location filename="../qml/pages/Topscore.qml" line="121"/>
         <source>Part 2</source>
         <translation>Teil 2</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="133"/>
-        <location filename="../qml/pages/Topscore.qml" line="144"/>
+        <location filename="../qml/pages/Topscore.qml" line="135"/>
+        <location filename="../qml/pages/Topscore.qml" line="146"/>
         <source>Total part 2</source>
         <translation>Gesamtsumme Teil 2</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="138"/>
-        <location filename="../qml/pages/Topscore.qml" line="148"/>
+        <location filename="../qml/pages/Topscore.qml" line="140"/>
+        <location filename="../qml/pages/Topscore.qml" line="150"/>
         <source>Grand Total</source>
         <translation>Gesamtsumme</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="160"/>
-        <location filename="../qml/pages/Topscore.qml" line="358"/>
+        <location filename="../qml/pages/Topscore.qml" line="162"/>
+        <location filename="../qml/pages/Topscore.qml" line="360"/>
         <source>1st Roll</source>
         <translation>1. Wurf</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="170"/>
+        <location filename="../qml/pages/Topscore.qml" line="172"/>
         <source>2nd Roll</source>
         <translation>2. Wurf</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="173"/>
+        <location filename="../qml/pages/Topscore.qml" line="175"/>
         <source>Last roll</source>
         <translation>Letzter Wurf</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="176"/>
+        <location filename="../qml/pages/Topscore.qml" line="178"/>
         <source>Enter score</source>
         <translation>Ergebnis eintragen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="344"/>
+        <location filename="../qml/pages/Topscore.qml" line="346"/>
         <source>Scoring %1: %2</source>
         <extracomment>%1 = category name (e.g. &quot;Fives&quot;), %2 = points</extracomment>
         <translation>Wertung %1: %2</translation>

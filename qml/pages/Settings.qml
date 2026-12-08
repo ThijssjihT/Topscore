@@ -6,6 +6,7 @@ Page {
     allowedOrientations: Orientation.All
 
     SilicaFlickable{
+        VerticalScrollDecorator {}
         anchors.fill: parent
         contentHeight: column.height
         Column {
@@ -20,7 +21,7 @@ Page {
             Slider {
                 id:             remorseTimeSlider
                 width:          parent.width
-                minimumValue:   0
+                minimumValue:   100
                 maximumValue:   6000
                 value:          3000
                 stepSize:       100
@@ -31,7 +32,7 @@ Page {
             }
 
             TextSwitch {
-                text:           qsTr("Enable restarting from menu.")
+                text:           qsTr("Enable restarting from menu")
                 description:    qsTr("Enable starting a new game directly from the game's drop down menu. This does make it easier to abandon games.")
                 automaticCheck: false
                 checked:        allowNewGame.value
