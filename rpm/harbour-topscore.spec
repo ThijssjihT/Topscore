@@ -1,7 +1,7 @@
 Name:       harbour-topscore
 
 Summary:    Topscore
-Version:    1.1.0
+Version:    1.1.1
 Release:    1
 License:    0BSD
 URL:        https://github.com/ThijssjihT/Topscore

@@ -69,11 +69,11 @@ Page {
             }
             MenuItem {
                 text:       qsTr("Settings")
-                onClicked:  pageStack.animatorPush(Qt.resolvedUrl("Settings.qml"))
+                onClicked:  pageStack.push(Qt.resolvedUrl("Settings.qml"))
             }
             MenuItem {
                 text:       qsTr("Top scores")
-                onClicked:  pageStack.animatorPush(Qt.resolvedUrl("Scores.qml"))
+                onClicked:  pageStack.push(Qt.resolvedUrl("Scores.qml"))
             }
         }
 
@@ -242,7 +242,7 @@ Page {
         onTriggered: {
             scoreStore.addScore(grandTotalVal)
             var rank = scoreStore.rankFor(grandTotalVal)
-            pageStack.animatorReplace(Qt.resolvedUrl("Scores.qml"), {
+            pageStack.replace(Qt.resolvedUrl("Scores.qml"), {
                 justFinishedScore: grandTotalVal,
                 justFinishedRank:  rank
             })
