@@ -260,8 +260,7 @@ Page {
     }
 
     function rollDie() {
-        //return Math.floor(Math.random() * 6) + 1
-        return 5
+        return Math.floor(Math.random() * 6) + 1
     }
 
     function diceValues() {
