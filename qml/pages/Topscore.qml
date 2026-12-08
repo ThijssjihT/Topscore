@@ -60,7 +60,10 @@ Page {
             MenuItem {
                 text:       qsTr("Restart game")
                 enabled:    allowNewGame.value
-                onClicked:  pageStack.replaceAbove(null, Qt.resolvedUrl("Topscore.qml"))
+                onClicked:  commitRemorse.execute(
+                                qsTr("Restarting"),
+                                function() { pageStack.replaceAbove(null, Qt.resolvedUrl("Topscore.qml")) },
+                                remorseTime.value )
             }
             MenuItem {
                 text:       qsTr("Settings")
@@ -346,7 +349,7 @@ Page {
                 pendingIndex = -1
                 resetTurn()
             },
-            3000
+            remorseTime.value
         )
     }
 
