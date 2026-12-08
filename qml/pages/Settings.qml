@@ -18,7 +18,7 @@ Page {
             }
 
             Slider {
-                id:             remorseTime
+                id:             remorseTimeSlider
                 width:          parent.width
                 minimumValue:   0
                 maximumValue:   6000

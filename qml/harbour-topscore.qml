@@ -4,9 +4,9 @@ import Nemo.Configuration 1.0
 import "pages"
 
 ApplicationWindow {
-    property alias scoreStore: theStore
-    property alias remorseTime:   remorseTimeValue
-    property alias allowNewGame:  allowNewGameValue
+    property alias scoreStore:  theStore
+    property alias remorseTime: remorseTimeValue
+    property alias allowNewGame:allowNewGameValue
 
     ScoreStore { id: theStore }
 
