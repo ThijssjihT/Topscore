@@ -46,6 +46,7 @@ Page {
     property bool           bonusRule:          extraBonus.value    // locked at the first score of a game
     property int            bonusCount:         0
     readonly property int   topScoreBonus:      bonusCount * 100
+    property bool           jokerRule:          jokerRules.value    // locked at the first score of a game
 
     RemorsePopup {
         id:             commitRemorse
@@ -259,7 +260,8 @@ Page {
     }
 
     function rollDie() {
-        return Math.floor(Math.random() * 6) + 1
+        //return Math.floor(Math.random() * 6) + 1
+        return 5
     }
 
     function diceValues() {
@@ -324,20 +326,51 @@ Page {
         return false
     }
 
-    function topScoreEntry() {
+    function entryByKey(key) {
         for (var i = 0; i < scoreModel.count; i++) {
             var e = scoreModel.get(i)
-            if (e.key === "topscore") return e
+            if (e.key === key) return e
         }
         return null
     }
 
+    function sectionHasOpen(sec) {
+        for (var i = 0; i < scoreModel.count; i++) {
+            var e = scoreModel.get(i)
+            if (e.section === sec && !e.filled) return true
+        }
+        return false
+    }
+
     function isExtraTopScore(dice) {
-        return allSame(dice) && topScoreEntry().filled
+        return allSame(dice) && entryByKey("topscore").filled
     }
 
     function earnsBonus(dice) {
-        return bonusRule && isExtraTopScore(dice) && topScoreEntry().score === 50
+        return bonusRule && isExtraTopScore(dice) && entryByKey("topscore").score === 50
+    }
+
+    readonly property var upperKeys: ["ones", "twos", "threes", "fours", "fives", "sixes"]
+
+    // Returns "" if the box may be used, otherwise a message saying where to score.
+    function jokerBlockReason(entry, dice) {
+        var upper = entryByKey(upperKeys[dice[0] - 1])
+        if (!upper.filled)
+            return entry.key === upper.key ? ""
+                 //: %1 = upper box name, e.g. "Fives"
+                 : qsTr("Joker: score this in %1").arg(upper.label)
+        if (entry.section === 2) return ""
+        return sectionHasOpen(2) ? qsTr("Joker: score this in part 2") : ""
+    }
+
+    // Five of a kind counts as a valid Full House or Straight.
+    function jokerScoreFor(key, dice) {
+        switch (key) {
+        case "fullhouse":       return 25
+        case "smallstraight":   return 30
+        case "largestraight":   return 40
+        }
+        return scoreFor(key, dice)   // upper boxes, 3/4 of a kind and Chance already score correctly
     }
 
     function scoreFor(key, dice) {
@@ -364,8 +397,17 @@ Page {
         var entry = scoreModel.get(index)
         if (entry.filled) return    // ← prevents overwriting
 
-        var dice = diceValues()
-        var s = scoreFor(entry.key, dice)
+        var dice  = diceValues()
+        var joker = jokerRule && isExtraTopScore(dice)
+        if (joker) {
+            var reason = jokerBlockReason(entry, dice)
+            if (reason !== "") {
+                Notices.show(reason, Notice.Short, Notice.Center)
+                return
+            }
+        }
+
+        var s     = joker ? jokerScoreFor(entry.key, dice) : scoreFor(entry.key, dice)
         var bonus = earnsBonus(dice)
         var msg   = bonus
                   //: %1 = category name, %2 = points, %3 = bonus points
@@ -375,10 +417,12 @@ Page {
 
         pendingIndex = index
         commitRemorse.execute(
-            //: %1 = category name (e.g. "Fives"), %2 = points
-            qsTr("Scoring %1: %2").arg(entry.label).arg(s),
+            msg,
             function() {
-                if (scoreTick === 0) bonusRule = extraBonus.value
+                if (scoreTick === 0) {                  // fix the rules for this game
+                    bonusRule = extraBonus.value
+                    jokerRule = jokerRules.value
+                }
                 scoreModel.setProperty(index, "score",  s)
                 scoreModel.setProperty(index, "filled", true)
                 if (bonus) bonusCount++

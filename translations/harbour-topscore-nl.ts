@@ -233,7 +233,7 @@
     </message>
     <message>
         <location filename="../qml/pages/Topscore.qml" line="30"/>
-        <location filename="../qml/pages/Topscore.qml" line="94"/>
+        <location filename="../qml/pages/Topscore.qml" line="95"/>
         <source>Top Score</source>
         <translation>Top Score</translation>
     </message>
@@ -248,103 +248,113 @@
         <translation>Kans</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="66"/>
+        <location filename="../qml/pages/Topscore.qml" line="67"/>
         <source>Restart game</source>
         <translation>Spel herstarten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="69"/>
+        <location filename="../qml/pages/Topscore.qml" line="70"/>
         <source>Restarting</source>
         <translation>Herstarten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="74"/>
+        <location filename="../qml/pages/Topscore.qml" line="75"/>
         <source>Settings</source>
         <translation>Instellingen</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="78"/>
+        <location filename="../qml/pages/Topscore.qml" line="79"/>
         <source>Top scores</source>
         <translation>Top scores</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="95"/>
+        <location filename="../qml/pages/Topscore.qml" line="96"/>
         <source>Part 1</source>
         <translation>Deel 1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="109"/>
+        <location filename="../qml/pages/Topscore.qml" line="110"/>
         <source>Total points</source>
         <translation>Totale punten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="114"/>
+        <location filename="../qml/pages/Topscore.qml" line="115"/>
         <source>Bonus on 63 or more</source>
         <translation>Bonus op 63 of meer</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="115"/>
+        <location filename="../qml/pages/Topscore.qml" line="116"/>
         <source>35 points</source>
         <translation>35 punten</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="119"/>
-        <location filename="../qml/pages/Topscore.qml" line="151"/>
+        <location filename="../qml/pages/Topscore.qml" line="120"/>
+        <location filename="../qml/pages/Topscore.qml" line="152"/>
         <source>Total part 1</source>
         <translation>Totaal deel 1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="124"/>
+        <location filename="../qml/pages/Topscore.qml" line="125"/>
         <source>Part 2</source>
         <translation>Deel 2</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="139"/>
+        <location filename="../qml/pages/Topscore.qml" line="140"/>
         <source>Top Score bonus</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="144"/>
-        <location filename="../qml/pages/Topscore.qml" line="155"/>
+        <location filename="../qml/pages/Topscore.qml" line="145"/>
+        <location filename="../qml/pages/Topscore.qml" line="156"/>
         <source>Total part 2</source>
         <translation>Totaal deel 2</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="149"/>
-        <location filename="../qml/pages/Topscore.qml" line="159"/>
+        <location filename="../qml/pages/Topscore.qml" line="150"/>
+        <location filename="../qml/pages/Topscore.qml" line="160"/>
         <source>Grand Total</source>
         <translation>Eindtotaal</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="171"/>
-        <location filename="../qml/pages/Topscore.qml" line="395"/>
+        <location filename="../qml/pages/Topscore.qml" line="172"/>
+        <location filename="../qml/pages/Topscore.qml" line="439"/>
         <source>1st Roll</source>
         <translation>1e worp</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="181"/>
+        <location filename="../qml/pages/Topscore.qml" line="182"/>
         <source>2nd Roll</source>
         <translation>2e worp</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="184"/>
+        <location filename="../qml/pages/Topscore.qml" line="185"/>
         <source>Last roll</source>
         <translation>Laatste worp</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="187"/>
+        <location filename="../qml/pages/Topscore.qml" line="188"/>
         <source>Enter score</source>
         <translation>Score invoeren</translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="372"/>
+        <location filename="../qml/pages/Topscore.qml" line="361"/>
+        <source>Joker: score this in %1</source>
+        <extracomment>%1 = upper box name, e.g. &quot;Fives&quot;</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/Topscore.qml" line="363"/>
+        <source>Joker: score this in part 2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/Topscore.qml" line="414"/>
         <source>Scoring %1: %2 + %3 bonus</source>
         <extracomment>%1 = category name, %2 = points, %3 = bonus points</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/Topscore.qml" line="374"/>
-        <location filename="../qml/pages/Topscore.qml" line="379"/>
+        <location filename="../qml/pages/Topscore.qml" line="416"/>
         <source>Scoring %1: %2</source>
         <extracomment>%1 = category name (e.g. &quot;Fives&quot;), %2 = points</extracomment>
         <translation>Score %1: %2</translation>
